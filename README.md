@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://mansuetopaiva.github.io"><img src="https://img.shields.io/badge/Ver%20meu%20portf%C3%B3lio-22E3FF?style=for-the-badge&logo=googlechrome&logoColor=040B24" alt="Ver meu portfólio"></a>
   <a href="https://wa.me/5585998490844?text=Ol%C3%A1%2C%20Mansueto%21%20Vi%20seu%20GitHub%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="mailto:mansuetoonofre@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mansuetoonofre@gmail.com&amp;su=Contato%20pelo%20portf%C3%B3lio"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
 ## Sobre mim
@@ -70,7 +70,7 @@ Sou **Mansueto Paiva**, desenvolvedor full stack em Fortaleza – CE e criador d
   <a href="https://www.instagram.com/mansuetopaiva_/"><img src="https://img.shields.io/badge/@mansuetopaiva__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @mansuetopaiva_"></a>
   <a href="https://www.instagram.com/sites.flow/"><img src="https://img.shields.io/badge/@sites.flow-0A2463?style=for-the-badge&logo=instagram&logoColor=22E3FF" alt="Instagram @sites.flow"></a>
   <a href="https://wa.me/5585998490844?text=Ol%C3%A1%2C%20Mansueto%21%20Vi%20seu%20GitHub%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="mailto:mansuetoonofre@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mansuetoonofre@gmail.com&amp;su=Contato%20pelo%20portf%C3%B3lio"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://www.linkedin.com/in/mansueto-paiva-692463264/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
