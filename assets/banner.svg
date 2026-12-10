@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Mansueto Paiva · Desenvolvedor Full Stack · Sites.Flow">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a2463"/>
+      <stop offset=".55" stop-color="#040b24"/>
+      <stop offset="1" stop-color="#03081a"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22e3ff"/>
+      <stop offset="1" stop-color="#1a6dff"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".22" cy=".5" r=".5">
+      <stop offset="0" stop-color="#1a6dff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#1a6dff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#22e3ff" opacity=".5"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".7" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="dotmask"><rect width="220" height="150" fill="url(#fade)"/></mask>
+    <clipPath id="round"><rect width="1200" height="320" rx="24"/></clipPath>
+    <style>
+      .wave { fill: none; stroke: #22e3ff; stroke-width: 2.5; filter: url(#glow); }
+      .w1 { animation: drift 9s ease-in-out infinite alternate; }
+      .w2 { opacity: .4; animation: drift 13s ease-in-out infinite alternate-reverse; }
+      @keyframes drift { to { transform: translate(-60px, -14px); } }
+      .name { font: italic 900 76px 'Montserrat', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: -2px; }
+      .role { font: 600 26px 'Montserrat', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #dbe8ff; }
+      .tag { font: 500 18px 'JetBrains Mono', 'Consolas', 'Menlo', monospace; fill: #22e3ff; letter-spacing: 3px; }
+      .icon { fill: none; stroke: #22e3ff; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; filter: url(#glow); }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .in { opacity: 0; animation: up .9s cubic-bezier(.2,.8,.2,1) forwards; }
+      .d1 { animation-delay: .15s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .55s; }
+      @keyframes up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .in { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#halo)"/>
+    <rect x="0" y="170" width="220" height="150" fill="url(#dots)" mask="url(#dotmask)" transform="translate(0,0)"/>
+    <path class="wave w1" d="M-40 300 C 260 200, 560 330, 860 240 S 1200 190, 1300 230"/>
+    <path class="wave w2" d="M-40 320 C 300 250, 620 340, 900 280 S 1220 240, 1300 270"/>
+
+    <!-- ícone </> -->
+    <g transform="translate(110 104)">
+      <rect x="0" y="0" width="112" height="112" rx="24" fill="#061640" stroke="url(#txt)" stroke-width="5" filter="url(#glow)"/>
+      <path class="icon" d="M40 34 L22 56 L40 78"/>
+      <path class="icon" d="M72 34 L90 56 L72 78"/>
+      <path class="icon" d="M63 26 L49 86" stroke="#fff"/>
+    </g>
+
+    <g transform="translate(270 0)">
+      <text class="tag in" x="0" y="96">SITES.FLOW · SOLUÇÕES DIGITAIS</text>
+      <text class="name in d1" x="0" y="176" fill="#fff">Mansueto <tspan fill="url(#txt)">Paiva</tspan></text>
+      <text class="role in d2" x="0" y="226">Desenvolvedor Full Stack · Fortaleza – CE<tspan class="cursor" fill="#22e3ff"> _</tspan></text>
+    </g>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="23" fill="none" stroke="#22e3ff" stroke-opacity=".35" stroke-width="2"/>
+</svg>
