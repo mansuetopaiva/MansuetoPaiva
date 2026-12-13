@@ -35,7 +35,7 @@ Sou **Mansueto Paiva**, desenvolvedor full stack em Fortaleza – CE e criador d
       <h3>🏢 Hub Corretoras</h3>
       <p>Plataforma SaaS para corretoras de planos de saúde e seguros. Cada corretora tem seu próprio ambiente, com endereço, cores e logo. Inclui carteira de clientes PF e PJ, equipe com permissões, documentos, financeiro e relatórios.</p>
       <p><code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>PostgreSQL</code></p>
-      <a href="https://flow-corretagem-front.vercel.app"><b>Ver projeto →</b></a>
+      <a href="https://hubcorretorasfront.vercel.app"><b>Ver projeto →</b></a>
     </td>
     <td width="33%" valign="top">
       <h3>⚖️ Calculadora de IMC</h3>
